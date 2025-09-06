@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.glass-morphism { @apply backdrop-blur-xl border border-white/20 shadow-2xl; }
+.card-3d { transform-style: preserve-3d; transition: all .3s ease; perspective: 1000px; }
+.card-3d:hover { transform: rotateY(3deg) rotateX(1deg) translateZ(10px); }
+.progress-bar-3d { position: relative; overflow: hidden; }
+.progress-bar-3d::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.25), transparent); animation: shimmer 2s infinite; }
+
